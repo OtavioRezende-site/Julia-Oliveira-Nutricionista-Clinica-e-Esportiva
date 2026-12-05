@@ -1,0 +1,6 @@
+{
+  "name": "Julia Oliveira — Nutricionista Clínica e Esportiva",
+  "description": "Atendimento nutricional clínico e esportivo com Julia Oliveira (CRN 43418). Consultas presenciais em Paulista, Olinda e Recife, e atendimento on-line.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
