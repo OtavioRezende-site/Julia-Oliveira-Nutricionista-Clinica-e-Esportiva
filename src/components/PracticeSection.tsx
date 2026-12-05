@@ -4,8 +4,9 @@ import { ArrowUpRight, Sprout } from 'lucide-react';
 import { CONTACT_CONFIG, getWhatsAppAnchorProps } from '../config/contact';
 import { Reveal } from './Reveal';
 import { WhatsAppIcon } from './WhatsAppIcon';
+import practiceImage from '../assets/images/clinical_sports_balance_1796510370834.jpg';
 
-const PRACTICE_IMAGE_PATH = '/src/assets/images/clinical_sports_balance_1796510370834.jpg';
+const PRACTICE_IMAGE_PATH = practiceImage;
 
 type FocusAreaId = 'Nutrição Clínica' | 'Nutrição Esportiva';
 

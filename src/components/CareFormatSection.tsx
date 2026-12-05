@@ -3,8 +3,9 @@ import { ArrowUpRight, MapPin, Video } from 'lucide-react';
 import { CONTACT_CONFIG, getWhatsAppAnchorProps } from '../config/contact';
 import { Reveal } from './Reveal';
 import { WhatsAppIcon } from './WhatsAppIcon';
+import studioImage from '../assets/images/consultation_studio_detail_1796510371390.jpg';
 
-const STUDIO_IMAGE_PATH = '/src/assets/images/consultation_studio_detail_1796510371390.jpg';
+const STUDIO_IMAGE_PATH = studioImage;
 
 export function CareFormatSection() {
   const [imageError, setImageError] = useState(false);

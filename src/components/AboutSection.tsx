@@ -4,7 +4,7 @@ import { CONTACT_CONFIG, PROFESSIONAL_INFO, getWhatsAppAnchorProps } from '../co
 import { Reveal } from './Reveal';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
-const NUTRITIONIST_PHOTO_PATH = '/assets/aistudio/Screenshot_20261205_195125_Instagram_fbcbf6ff.jpg';
+const NUTRITIONIST_PHOTO_PATH = `${import.meta.env.BASE_URL}assets/aistudio/Screenshot_20261205_195125_Instagram_fbcbf6ff.jpg`;
 
 export function AboutSection() {
   const [photoError, setPhotoError] = useState(false);

@@ -4,14 +4,16 @@ import { ArrowUpRight } from 'lucide-react';
 import { CONTACT_CONFIG, getWhatsAppAnchorProps } from '../config/contact';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 const HERO_MEDIA = {
   desktop: {
-    video: '/assets/aistudio/Nutritionist_consultation_video___9be97d72_1080p_2888c156.mp4',
-    poster: '/images/hero-poster-desktop.jpg',
+    video: `${BASE_URL}assets/aistudio/Nutritionist_consultation_video___9be97d72_1080p_2888c156.mp4`,
+    poster: `${BASE_URL}images/hero-poster-desktop.jpg`,
   },
   mobile: {
-    video: '/assets/aistudio/Nutricionista_atendendo_cliente___03368f91_1080p_0342303a.mp4',
-    poster: '/images/hero-poster-mobile.jpg',
+    video: `${BASE_URL}assets/aistudio/Nutricionista_atendendo_cliente___03368f91_1080p_0342303a.mp4`,
+    poster: `${BASE_URL}images/hero-poster-mobile.jpg`,
   },
 } as const;
 
